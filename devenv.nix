@@ -114,7 +114,7 @@ let
     # Packs de traduction française tiers présents dans le modpack de référence. vsopenfrench vise à
     # couvrir leur périmètre avec ses propres traductions : leurs textes ne comptent pas comme
     # traduits (audit, lint, vs-gen). Ils restent chargés pour comparer la terminologie.
-    TRANSLATION_PACKS = {"modtraductionsfr", "vintagestoryfr", "frtraductionmods"}
+    TRANSLATION_PACKS = {"vintagestoryfr", "frtraductionmods"}
 
     def visible(text):
         """Texte affiché, sans balises ni puces : « <font …>• Archer</font> » -> « Archer »."""
@@ -229,8 +229,11 @@ let
         return json.loads(fetch(f"{MODDB_API}/{path}"))
 
     _aliases = None
-    def moddb_resolve(modid, moddb):
-        """Renvoie (id ModDB, fiche). Repli sur l'urlalias pour les mods mal étiquetés."""
+    def moddb_resolve(modid, moddb, required=True):
+        """Renvoie (id ModDB, fiche). Repli sur l'urlalias pour les mods mal étiquetés.
+
+        Mod introuvable : arrêt, ou fiche None si required est faux (mod retiré de la ModDB).
+        """
         global _aliases
         data = moddb_api(f"mod/{moddb or modid}")
         if str(data.get("statuscode")) == "200":
@@ -238,6 +241,8 @@ let
         if _aliases is None:
             _aliases = {m.get("urlalias"): m["modid"] for m in moddb_api("mods")["mods"]}
         if modid not in _aliases:
+            if not required:
+                return moddb, None
             sys.exit(f"{modid}: introuvable sur la ModDB ; renseigner \"moddb\" dans mods.json")
         return _aliases[modid], moddb_api(f"mod/{_aliases[modid]}")["mod"]
 
@@ -299,7 +304,8 @@ let
     Retient, pour chaque mod, la release de plus haute version (SemVer) dont les tags contiennent
     la version du jeu de mods.json, et jamais une version inférieure à celle de mods.json : un
     auteur peut publier une 2.1.x stable après une 2.2.0-rc. --write met mods.json à jour (sha256
-    compris) ; --markdown écrit la liste des mises à jour en tableau. Sort en 0 dans tous les
+    compris) ; --markdown écrit la liste des mises à jour en tableau. Un mod retiré de la ModDB
+    est gardé tel quel et signalé (avertissement, ligne du rapport). Sort en 0 dans tous les
     cas : c'est vs-audit qui dit s'il y a de nouveaux textes.
     """
     def version_key(version):
@@ -315,9 +321,14 @@ let
     lock_path = ROOT / "mods.json"
     lock = json.loads(lock_path.read_text("utf-8"))
     game = lock["game"]
-    updates, mods = [], []
+    updates, mods, missing = [], [], []
     for old in lock["mods"]:
-        moddb, mod = moddb_resolve(old["modid"], old.get("moddb"))
+        moddb, mod = moddb_resolve(old["modid"], old.get("moddb"), required=False)
+        if mod is None:
+            print(f"{old['modid']} : absent de la ModDB, gardé en {old['version']}", file=sys.stderr)
+            missing.append((old["modid"], old["version"]))
+            mods.append(old)
+            continue
         compatible = [r for r in mod["releases"] if game in r.get("tags", [])]
         release = max(compatible, key=lambda r: version_key(r["modversion"]), default=None)
         if (release is None or release["fileid"] == old["fileid"]
@@ -337,6 +348,9 @@ let
         if updates:
             lines += ["| Mod | Référence | Nouvelle version |", "| --- | --- | --- |"]
             lines += [f"| [`{m}`]({page}) | {a} | {b} |" for m, a, b, page in updates]
+        if missing:
+            lines += [""] * bool(updates) + ["Absents de la ModDB (gardés tels quels) : "
+                      + ", ".join(f"`{m}` ({v})" for m, v in missing) + "."]
         markdown.write_text("\n".join(lines) + "\n", encoding="utf-8")
   '';
 

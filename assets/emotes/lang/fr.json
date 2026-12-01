@@ -122,5 +122,6 @@
   "emotes:hotkey-wheel": "Roue des émotes (maintenir)",
   "emotes:favorites-hint": "Clic droit sur une émote pour l'ajouter aux favoris ou l'en retirer",
   "emotes:favorites-empty": "Aucun favori pour l'instant. Clic droit sur une émote pour en ajouter un.",
-  "emotes:wheel-hint": "Molette pour changer de catégorie, clic droit pour mettre en favori"
+  "emotes:wheel-hint": "Molette pour changer de catégorie, clic droit pour mettre en favori",
+  "emotes:emote-slowclap": "Applaudir lentement"
 }

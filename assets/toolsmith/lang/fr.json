@@ -12,5 +12,12 @@
   "toolsmith:item-whetstone-syenite": "Pierre à aiguiser en syénite",
   "toolsmith:block-grindstone-diorite-north": "Meule en diorite",
   "toolsmith:block-grindstone-gabbro-north": "Meule en gabbro",
-  "toolsmith:block-grindstone-quartzite-north": "Meule en quartzite"
+  "toolsmith:block-grindstone-quartzite-north": "Meule en quartzite",
+  "toolsmith:item-whetstone-greenstone": "Pierre à aiguiser en roche verte",
+  "toolsmith:item-whetstone-tonalite": "Pierre à aiguiser en tonalite",
+  "toolsmith:block-grindstone-dacite-north": "Meule en dacite",
+  "toolsmith:block-grindstone-granulite-north": "Meule en granulite",
+  "toolsmith:block-grindstone-rhyolite-north": "Meule en rhyolite",
+  "toolsmith:block-grindstone-syenite-north": "Meule en syénite",
+  "toolsmith:block-grindstone-tonalite-north": "Meule en tonalite"
 }

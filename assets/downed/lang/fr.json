@@ -6,7 +6,6 @@
   "stowplayer": "Maintenir pour porter le joueur traîné sur le dos",
   "unstowplayer": "Déposer le joueur à terre (mains nues)",
   "succumb": "Vous succomberez à vos blessures dans environ {0}.",
-  "giveup": "Pour abandonner, maintenez <hotkey>giveup</hotkey>",
   "giveup-hotkey": "Abandonner en étant à terre",
   "no-commands": "Vous ne pouvez pas exécuter cette commande en étant à terre.",
   "setting-group-general": "Général",
@@ -108,5 +107,14 @@
   "deathchoice-pvp": "JcJ",
   "deathchoice-confirm": "Confirmer",
   "deathchoice-countdown": "{0} pour décider",
-  "passedout-waiting": "Tout devient noir..."
+  "passedout-waiting": "Tout devient noir...",
+  "drag-exhausted": "Vous n'avez plus la force de traîner ce joueur.",
+  "PassedOutInvulnerabilitySeconds": "Protection au réveil",
+  "PassedOutInvulnerabilitySeconds-comment": "Secondes pendant lesquelles un joueur ne subit aucun dégât après être revenu à lui d'une perte de connaissance (0 = aucune protection).",
+  "PassedOutMoveToShore": "Ramener sur la rive",
+  "PassedOutMoveToShore-comment": "Un joueur qui perd connaissance dans l'eau ou la lave est déplacé vers l'endroit sec le plus proche (jusqu'à 256 blocs).",
+  "GiveUpText": "Texte d'abandon",
+  "GiveUpText-comment": "Texte affiché sous le minuteur à terre. Accepte la mise en forme VTML. Par défaut, une balise hotkey affiche la touche associée à l'abandon.",
+  "BloodDecalRainWashHours": "Lavage des décalques de sang par la pluie (heures en jeu)",
+  "BloodDecalRainWashHours-comment": "Heures de pluie en jeu nécessaires pour laver le sang frais exposé au ciel. Les décalques persistants mettent deux fois plus de temps, la neige ne compte pas. Le sang disparaît au passage de nettoyage suivant, pas pendant la pluie. Mettre à 0 pour désactiver."
 }

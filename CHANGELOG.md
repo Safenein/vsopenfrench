@@ -71,6 +71,31 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
   les anciens masques personnalisables obsolètes et les pages « Personnalisation de masque » du
   guide, disparus du mod, sont retirés (299 clés). Mises à jour sans nouveau texte : alchemy
   2.2.0-rc.15, deciduoustrees 2.1.0, effectlib 1.2.2, WCF/EF Compat 1.3.3.
+- Modpack de référence mis à jour une troisième fois (64 mods, issue #5), 1 860 nouveaux textes
+  traduits :
+  - Alpha Weapon Pack Rebalanced 2.1.0 (350 armes : macuahuitl, bulibuli, boomerangs, lances de
+    cérémonie… et guide réécrit) ; Gondola Cable Car 1.0.0 (287 : planificateur, tonneaux et
+    embarcadères, éoliennes de tour) ; Medieval Architecture 1.1.3 (240 : remplissages en pisé,
+    briques et plâtre, nuancier des matériaux) ; A Culinary Artillery 2.0.0-dev.32 (237 :
+    bouteilles, bouchons, cire à cacheter) ; vintageskavenrat 1.8.0 (176 : fourrures, cornes,
+    voix) ; Alchemy 2.2.0-rc.19 (138 réglages par palier) ; Rustbound Magic 4.0.8
+    (compréhensions) ;
+  - Spa & Sauna, Universal Display Lib 1.7.0, effectlib, dead (blessures graduées), effectshud,
+    Purposeful Storage, downed, Forgotten Armory (facore 1.6.0, Landsknecht 2.0.0), Toolsmith,
+    Window Display, Better Ruins, Improved Metallurgy 1.3.1 (fonte brute) et autres petits lots ;
+  - Expanded Foods (`vs-gen`) : tartes mixtes au « Cheddar cheese ».
+- Textes anglais modifiés retraduits (157) : armures Forgotten Armory renommées (« d'écailles »,
+  « de plates » retirés), lance lourde devenue lance de cérémonie, guides des ateliers d'armure
+  et d'Aldi's Crafts, cartouche en lin (Walking Stick), aide de construction des arches et
+  fenêtres, réglages `/IM pigiron`.
+- Specialized Classes 4.0.0-rc.2 livre son propre français : nos 813 clés retirées, sauf les
+  noms à aligner (Impitoyable, Pillard, Ombragé, surcharges justifiées). Better Ruins traduit lui
+  aussi ses dialogues (296 clés retirées) ; clés renommées de vintageskavenrat reportées.
+  Céramique « earthyorange » d'A Culinary Artillery : « orange foncé », comme le jeu.
+- `vs-check-updates` ne s'arrête plus sur un mod retiré de la ModDB : il le garde, l'avertit et
+  le signale dans le rapport. Le workflow `mods.yml` échouait chaque lundi depuis le 9 novembre.
+- Mod Traductions FR (modtraductionsfr), retiré de la ModDB, sort du modpack de référence
+  (210 mods) et de `TRANSLATION_PACKS`. Skeletons, lui aussi absent de la ModDB, reste en 0.6.2.
 
 ## [0.4.0] - 2026-10-04
 

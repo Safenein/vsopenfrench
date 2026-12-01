@@ -82,7 +82,7 @@ se traduit lui-même.
 - ✔ **Ne livrer que les trous.** Une clé déjà traduite par le mod lui-même ou par un autre mod
   n'est pas livrée : vsopenfrench, pack *theme*, charge après tous les mods, et sa valeur
   écraserait la leur. Exception : les packs de traduction tiers (`TRANSLATION_PACKS` dans
-  `devenv.nix` : modtraductionsfr, vintagestoryfr, frtraductionmods) ne comptent pas, car
+  `devenv.nix` : vintagestoryfr, frtraductionmods) ne comptent pas, car
   vsopenfrench couvre leur périmètre avec ses propres traductions. Une « traduction » vide ou
   restée en anglais dans le fr.json d'un mod ne compte pas non plus (sauf texte listé dans
   `lint/identiques.txt`) : on la remplace, et la nôtre s'affiche en jeu. Exception assumée :

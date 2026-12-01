@@ -14,6 +14,12 @@ game:trait-fleetfooted     # « Élusif » / « Pied léger »
 game:traitname-mender      # « Raccomodeur » : coquille, « Raccommodeur » dans la liste
 game:traitname-merciless   # « Sans pitié » / « Impitoyable »
 game:trait-pilferer        # « Cambrioleur » / « Pillard »
+
+# Specialized Classes 4.0 livre son français et redéfinit des caractéristiques du jeu de base :
+# sans ces clés, la liste et les recettes divergent à nouveau.
+game:trait-merciless       # « Sans pitié » dans la liste, « Impitoyable » partout ailleurs
+game:traitname-pilferer    # « Compatibilité : Vol » dans les recettes, « Pillard » dans la liste
+game:trait-sc-shaded       # « Hydrater ou Dihydrater : ombré » / « Ombragé » (et « Hydrater ou Diérate : Hydraté »)
 game:trait-precise         # « Minutieux » / « Précis »
 game:traitname-resourceful # « Plein de ressources » / « Débrouillard »
 
@@ -25,7 +31,4 @@ game:trait-burner     # allclasses dit « Incandescent », aldiclasses en fait u
 game:trait-butcher
 game:trait-farmer
 game:trait-fragile
-game:trait-hungry
-game:trait-lumberjack
 game:trait-miner
-game:trait-careless   # allclasses le laisse en anglais (« • Careless », sans l'espace finale)

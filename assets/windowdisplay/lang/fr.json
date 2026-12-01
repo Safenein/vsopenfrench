@@ -308,5 +308,13 @@
   "windowdisplay:glass-leaded": "Plombé",
   "windowdisplay:handbook-glasspane-title": "Vitre",
   "windowdisplay:materialkind-name-wood": "Bois",
-  "windowdisplay:materialkind-name-glass": "Verre"
+  "windowdisplay:materialkind-name-glass": "Verre",
+  "windowdisplay:block-windowdisplay-tallshutter2-closed": "Haut volet (2 de haut)",
+  "windowdisplay:block-windowdisplay-tallshutter2-open": "Haut volet (2 de haut)",
+  "windowdisplay:block-windowdisplay-tallshutter3-closed": "Haut volet (3 de haut)",
+  "windowdisplay:block-windowdisplay-tallshutter3-open": "Haut volet (3 de haut)",
+  "windowdisplay:block-windowdisplay-tallshutter2edge-closed": "Haut volet (2 de haut)",
+  "windowdisplay:block-windowdisplay-tallshutter2edge-open": "Haut volet (2 de haut)",
+  "windowdisplay:block-windowdisplay-tallshutter3edge-closed": "Haut volet (3 de haut)",
+  "windowdisplay:block-windowdisplay-tallshutter3edge-open": "Haut volet (3 de haut)"
 }

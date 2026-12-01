@@ -1,7 +1,5 @@
 {
   "game:tabname-forgottenarmoryviking": "FA : style viking",
-  "chronicles-viking-title": "Chroniques : style viking",
-  "chronicles-viking-text": "<strong>Armures vikings</strong><br>L'armure de plates Bjarnhǫldr et l'armure de mailles Ragnbjörn comprennent chacune un casque, un plastron et des jambières, en fer, en fer météorique ou en acier. Les deux ensembles acceptent placage, bordures, décoration et réparation, et leur plan se découvre comme les autres. Les commandes exigent le mode créatif ; cover, trim, decoration et color valent none par défaut.<br><br><a href=\"handbook://item-facore:ornaments-metallicus-arietinus\">Metallicus Arietinus</a><br>Metallicus Arietinus est un ornement en cornes de bélier, qui n'existe qu'en simple. Comme Metallicus Laurea, il ne demande pas d'étoffe et ne se teint pas ; il se pose et se retire à l'établi de décoration.<br><br><strong>/fac viking_plate bjarnholdr &lt;piece&gt; &lt;metal&gt; [cover] [trim] [decoration] [color]</strong><br><strong>/fac viking_chain ragnbjorn &lt;piece&gt; &lt;metal&gt; [cover] [trim] [decoration] [color]</strong><br>piece : head, body, legs, all ; metal : iron, meteoriciron, steel.<br><strong>/fac viking_plate bjarnholdr all steel</strong><br><strong>/fac viking_chain ragnbjorn head steel none brass metallicus-arietinus plain</strong>",
   "item-fa-viking-schematic": "Style viking (plan)",
   "item-fa-viking-rolled-schematic": "Style viking (plan roulé)",
   "item-platehead-bjarnholdr-iron": "Casque Bjarnhǫldr (Fer)",

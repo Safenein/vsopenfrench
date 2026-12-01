@@ -20,7 +20,7 @@
   "game:handbook-item-usage-powdered-ore-cobaltblue": "Utilisé comme pigment bleu pour le verre coloré, les émaux, les teintures et la peinture.",
   "game:handbook-item-usage-powdered-ore-cobaltgreen": "Utilisé comme pigment vert pour le verre coloré, les émaux, les teintures et la peinture résistante à la lumière.",
   "game:handbook-item-usage-powdered-ore-cobaltsulfate": "Utilisé comme pigment rouge pour le verre coloré, les émaux, les teintures et la peinture.",
-  "game:handbook-item-usage-powdered-ore-iodine": "Un antiseptique.",
+  "game:handbook-item-usage-powdered-ore-iodine": "Un antiseptique.<br> -&gt; Installez le mod <font color=\"#99c9f9\"><i>Vintage Healing</i></font> pour pouvoir l'utiliser.",
   "game:handbook-item-usage-powdered-ore-titaniumdioxide": "Un pigment d'un blanc éclatant, utilisé pour colorer le verre et les émaux.",
   "em:item-cobaltsulfateportion": "Sulfate de cobalt",
   "em:incontainer-item-cobaltsulfateportion": "Sulfate de cobalt",

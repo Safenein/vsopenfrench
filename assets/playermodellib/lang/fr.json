@@ -49,5 +49,6 @@
   "setting-comment-max_collision_box_horizontal": "Limite la largeur de la boîte de collision, pour pouvoir se faufiler dans des ouvertures de 1 bloc de large.",
   "setting-comment-max_eye_height": "Limite la hauteur des yeux : au-delà de 2.0, la caméra traversera les blocs en passant par des ouvertures de 2 blocs de haut.",
   "setting-comment-export_shape_files": "Exporte les formes ajustées de chaque pièce d'armure ou de vêtement équipée à chaque nouvelle tessellation, que l'on déclenche en équipant quelque chose. Les formes sont exportées dans le dossier ModConfig.",
-  "setting-comment-multi_thread_payer_shape_generation": "Déplace la génération du modèle du joueur dans un fil séparé, ce qui évite les blocages lors des mises à jour du joueur, mais peut causer des problèmes liés au multi-fil."
+  "setting-comment-multi_thread_payer_shape_generation": "Déplace la génération du modèle du joueur dans un fil séparé, ce qui évite les blocages lors des mises à jour du joueur, mais peut causer des problèmes liés au multi-fil.",
+  "game:part-traits-title": "<strong>Traits des parties</strong>"
 }

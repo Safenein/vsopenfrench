@@ -4,8 +4,10 @@
   "game:trait-clothier": "<font color=\"#84ff84\">• Drapier </font>",
   "game:trait-fleetfooted": "<font color=\"#84ff84\">• Pied léger </font>",
   "game:traitname-mender": "Raccommodeur",
+  "game:trait-merciless": "<font color=\"#84ff84\">• Impitoyable </font>",
   "game:traitname-merciless": "Impitoyable",
   "game:trait-pilferer": "<font color=\"#84ff84\">• Pillard </font>",
+  "game:traitname-pilferer": "Pillard",
   "game:trait-precise": "<font color=\"#84ff84\">• Précis </font>",
   "game:traitname-resourceful": "Débrouillard"
 }

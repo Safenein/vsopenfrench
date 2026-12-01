@@ -382,3 +382,51 @@ Hobbit
 Orrukin
 Skaven
 Threnkal
+
+# Ajouts de la mise à jour de décembre 2026 (issue #5)
+Acolyte
+Animal
+Anode
+Ascendant
+Assassin
+Bambu runcing
+Bulibuli
+Combustion
+Communis Sertum
+Communis Statua
+Concentration
+Direction
+Dreadlocks
+Duplication
+Expansion
+Falda
+Force
+Fortune
+Fracture
+Fruits
+Gastronome
+Illumination
+kJ
+Kintsugi
+Manifestation
+Metallicus Corona
+Metallicus Statua
+MJ
+Mordant
+Noble
+Nuisance
+Paladin
+Profession
+Projection
+Quartz
+Regalis Pluma
+Regalis Sertum
+Regalis Statua
+Saboteur
+Sources
+Stations
+Steampunk
+Vexilium
+{0} minute
+{0} minutes
+{0} voxels
