@@ -24,6 +24,7 @@ Carnivore
 Catalpa
 Chalix
 Chanterelle
+Charge
 Chlorociboria
 Chubbs
 Citrine
@@ -56,6 +57,7 @@ Excavation I
 Festalis
 Forgotten Armory
 Fragile
+G · Cartouche
 gal
 gal/s
 Gecko
@@ -94,11 +96,13 @@ Lupinae
 Malachite
 Mantellum
 Massicot
+Max
 Metallicus Arietinus
 Metallicus Laurea
 More Lanterns
 Mors
 Muffin
+N {0}  P {1}  K {2}
 Nickel
 Nominal
 normal
@@ -109,6 +113,7 @@ Onyx
 Orange
 Oribe Ikekomi Dōrō
 Oriental
+Page
 Palette (Jonas)
 Parasite
 Paulownia
@@ -126,6 +131,7 @@ Rage
 Regalis Crista
 Rictus
 Rimu
+Rocaille
 Roselle
 Sacrifice
 Sal
@@ -251,6 +257,7 @@ Elk Variants
 More Roads
 Couturier
 Stock
+{0} min
 °C
 °F
 "Terra preta"

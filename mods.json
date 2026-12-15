@@ -3,17 +3,17 @@
   "mods": [
     {
       "modid": "aculinaryartillery",
-      "version": "2.0.0-dev.32",
-      "fileid": 140873,
-      "url": "https://moddbcdn.vintagestory.at/ACulinaryArtillery_2_2cce38a4a95049ce37f67fe08fa409cc.zip?dl=ACulinaryArtillery_2.0.0-dev.32.zip",
-      "sha256": "4b5ce8c5c63f926ad444b50a890145fc5f1d8185a4eade685ee355b34139adb4"
+      "version": "2.0.0-dev.33",
+      "fileid": 147480,
+      "url": "https://moddbcdn.vintagestory.at/ACulinaryArtillery_2_f4368ed7481ebe0d6e2f61b566e50a2a.zip?dl=ACulinaryArtillery_2.0.0-dev.33.zip",
+      "sha256": "9ed81b2ef0df27b512c0235176b28b10a58348c4f4d81e52859724cc48e08337"
     },
     {
       "modid": "alchemy",
-      "version": "2.2.0-rc.19",
-      "fileid": 143912,
-      "url": "https://moddbcdn.vintagestory.at/alchemy_2.2.0-rc.19_1ddde81aba11376db0f32b74e4de0ad2.zip?dl=alchemy_2.2.0-rc.19.zip",
-      "sha256": "ec5fc15026916f60751036f7dc03181ef5c57db34125c74d31ce683242f5b50f"
+      "version": "2.2.0-rc.20",
+      "fileid": 144622,
+      "url": "https://moddbcdn.vintagestory.at/alchemy_2.2.0-rc.20_3326a31057ff1fd5fde7437a47f36860.zip?dl=alchemy_2.2.0-rc.20.zip",
+      "sha256": "c5127897c8c950913706e3b7af221833a6afbbd9c93ca3041b1288b16162d4e4"
     },
     {
       "modid": "aldiclasses",
@@ -220,17 +220,17 @@
     },
     {
       "modid": "effectlib",
-      "version": "1.2.5",
-      "fileid": 142849,
-      "url": "https://moddbcdn.vintagestory.at/effectlib_1.2.5_ded615b25c2ccaa6813425799d47ff42.zip?dl=effectlib_1.2.5.zip",
-      "sha256": "7ee37fb60f190fbe6ee7e94850e21e04c90a0db53358de68a1e5f96506a972f1"
+      "version": "1.2.6",
+      "fileid": 144620,
+      "url": "https://moddbcdn.vintagestory.at/effectlib_1.2.6_c11c2e04564abefde08bc3200d64733f.zip?dl=effectlib_1.2.6.zip",
+      "sha256": "0ad126ac2163cc7cd6c029d91735d218fb1494feb63a276e0c81d81af6e64ef5"
     },
     {
       "modid": "efmealsmodule",
-      "version": "1.0.0-dev.9",
-      "fileid": 128626,
-      "url": "https://moddbcdn.vintagestory.at/ExpandedFoods_MealsM_72ff1eb4843d72a680f1718585e03236.zip?dl=ExpandedFoods_MealsModule_1.0.0-dev.9.zip",
-      "sha256": "65c4bd877e8b61fbe99f7d5a46de7372304ace7510a4fbd9727bff68932bc084"
+      "version": "1.0.0-dev.10",
+      "fileid": 147482,
+      "url": "https://moddbcdn.vintagestory.at/ExpandedFoods_MealsM_a75bad50a45751447c90ff5114cca6ab.zip?dl=ExpandedFoods_MealsModule_1.0.0-dev.10.zip",
+      "sha256": "c59f93d70ec04e7ae70a8cdbf83bcc84a1cab8fdb2a3d6e9efe4306c8bf7a8f5"
     },
     {
       "modid": "elkphysics",
@@ -255,10 +255,10 @@
     },
     {
       "modid": "expandedfoods",
-      "version": "2.0.0-dev.18",
-      "fileid": 140405,
-      "url": "https://moddbcdn.vintagestory.at/ExpandedFoods_2.0.0-_ada834e3996d53afbdb15b4640256afa.zip?dl=ExpandedFoods_2.0.0-dev.18.zip",
-      "sha256": "2c31f97d8bae69f05d2d8ade687d143e0b7ce48dd6d2fa8d4ba4e3bc7aba5deb"
+      "version": "2.0.0-dev.19",
+      "fileid": 147481,
+      "url": "https://moddbcdn.vintagestory.at/ExpandedFoods_2.0.0-_5ab3df5b14a7812c4d10a1cc7a0208b0.zip?dl=ExpandedFoods_2.0.0-dev.19.zip",
+      "sha256": "2bf00c8dd6bebf66dddffd05660bbf2304d787470ccc2b0963fa3ea5d81289b1"
     },
     {
       "modid": "extrafurniture",
@@ -354,10 +354,10 @@
     },
     {
       "modid": "hydrateordiedrate",
-      "version": "2.5.11",
-      "fileid": 137966,
-      "url": "https://moddbcdn.vintagestory.at/hydrateordiedrate_2._624a9bbec855bcadb85b5cd19948498b.zip?dl=hydrateordiedrate_2.5.11.zip",
-      "sha256": "ea0a2d92273724acda9cb1e9c3238eb2661a197c64b72f70ae075da13f889ad8"
+      "version": "2.5.12",
+      "fileid": 148174,
+      "url": "https://moddbcdn.vintagestory.at/hydrateordiedrate_2._a30c5c0a56c7d37b725dfca7db78a503.zip?dl=hydrateordiedrate_2.5.12.zip",
+      "sha256": "8c852f6de683095aa109fa9f21bcfb7b2c519885181c0f5af68d59b67e85cf42"
     },
     {
       "modid": "immersivelanterns",
@@ -375,17 +375,17 @@
     },
     {
       "modid": "improvedhandbookrecipesfork",
-      "version": "1227.0.7",
-      "fileid": 141227,
-      "url": "https://moddbcdn.vintagestory.at/improvedhandbookreci_286ee23e8b602b11460046c80b8938a7.zip?dl=improvedhandbookrecipesfork-1227.0.7.zip",
-      "sha256": "88d79b1baa56666d524708645da402c8946ecd32f3d65232dbd47ff7a50dd9ca"
+      "version": "1227.0.8",
+      "fileid": 146235,
+      "url": "https://moddbcdn.vintagestory.at/improvedhandbookreci_1565b7986468114af4ff180d2f76091d.zip?dl=improvedhandbookrecipesfork-1227.0.8.zip",
+      "sha256": "2e6424152dc88b396b57a578e1192a7f7468e1552f1e47711894ade836eed66c"
     },
     {
       "modid": "jaunt",
-      "version": "3.3.1",
-      "fileid": 123788,
-      "url": "https://moddbcdn.vintagestory.at/jaunt_3.3.1_617dce59cb047b3401016a2fbd887ca5.zip?dl=jaunt_3.3.1.zip",
-      "sha256": "54c4d33e508ede71fa3eaacf34ff85363e48f3a069c67b70d250c5551f63e1af"
+      "version": "3.4.0",
+      "fileid": 148148,
+      "url": "https://moddbcdn.vintagestory.at/jaunt_3.4.0_ed0876f33c5ea26981f6842322d5f7ec.zip?dl=jaunt_3.4.0.zip",
+      "sha256": "c01011e4853bc9f53cdf75bb933d87ccca118f8635fed25b7dcb3d6b819c9176"
     },
     {
       "modid": "jsonpatcheslib",
@@ -515,10 +515,10 @@
     },
     {
       "modid": "overhaulliblegacycompat",
-      "version": "1.2.17",
-      "fileid": 139978,
-      "url": "https://moddbcdn.vintagestory.at/overhaulliblegacycom_93f98de36b374f5e5a7d14d10e27c4b8.zip?dl=overhaulliblegacycompat_1.2.17.zip",
-      "sha256": "ff2ffa8514825c4a6a681d28565cef4b0c60252acfb574dc6349d870afeee4fa"
+      "version": "1.2.18",
+      "fileid": 146282,
+      "url": "https://moddbcdn.vintagestory.at/overhaulliblegacycom_f0665e38a896a5a152b70fe69d8e48ed.zip?dl=overhaulliblegacycompat_1.2.18.zip",
+      "sha256": "a7572e9f992f6afc5edf36d35f2009fec2aa6140ae9806b5121daf93f78b9b3b"
     },
     {
       "modid": "firearmsfork",
@@ -536,10 +536,10 @@
     },
     {
       "modid": "combatoverhaulfork",
-      "version": "0.18.9",
-      "fileid": 128751,
-      "url": "https://moddbcdn.vintagestory.at/combatoverhaulfork_0_76dbadb1a7b003a20c1de79e7cdd1946.zip?dl=combatoverhaulfork_0.18.9.zip",
-      "sha256": "05189774f90879d667e27a855aaecc30582fd76f05ce75ac80f848fcfd96ba1e"
+      "version": "0.18.10",
+      "fileid": 146281,
+      "url": "https://moddbcdn.vintagestory.at/combatoverhaulfork_0_df83095934a42b05aa574ca075b8b32d.zip?dl=combatoverhaulfork_0.18.10.zip",
+      "sha256": "7566d0aac7a4a70fd64c3b916cd8db93565c2eac8682819da6b31d392fde5b9c"
     },
     {
       "modid": "armoryfork",
@@ -648,10 +648,10 @@
     },
     {
       "modid": "downed",
-      "version": "2.10.0",
-      "fileid": 144114,
-      "url": "https://moddbcdn.vintagestory.at/downed_2.10.0_b0a1841a3079f57689d0c730a9dbe188.zip?dl=downed_2.10.0.zip",
-      "sha256": "ddcd5750a9b349d2f207aad27165382b9e17b73ebadeec16f593508def281298"
+      "version": "2.10.1",
+      "fileid": 144609,
+      "url": "https://moddbcdn.vintagestory.at/downed_2.10.1_4cfcf3c74ce21f71792a6850ccf36e59.zip?dl=downed_2.10.1.zip",
+      "sha256": "d104169a32f1568bd355dd322544e1a7ed0975044df95f7114878b48abbec97f"
     },
     {
       "modid": "efchefstricks",
@@ -669,17 +669,17 @@
     },
     {
       "modid": "electricalprogressivebasics",
-      "version": "3.4.0",
-      "fileid": 135188,
-      "url": "https://moddbcdn.vintagestory.at/electricalprogressiv_7de09970d6129f756f3d5d89a7fc6b39.zip?dl=electricalprogressivebasics_3.4.0.zip",
-      "sha256": "8d5a8fbf43d98c317d9eb7433551669d5bbcfe91af3b1442e0e8adfc5e733a9d"
+      "version": "3.4.1",
+      "fileid": 145331,
+      "url": "https://moddbcdn.vintagestory.at/electricalprogressiv_7cbcbaad3409a58aeb5360da2fb5aed5.zip?dl=electricalprogressivebasics_3.4.1.zip",
+      "sha256": "f0a7b8e5dae19fd4df71370efb6ac9ca793ee1d1f52576961f810d52fb7c85a6"
     },
     {
       "modid": "electricalprogressiveindustry",
-      "version": "0.7.0",
-      "fileid": 91974,
-      "url": "https://moddbcdn.vintagestory.at/electricalprogressiv_26c9b6374b6447b0a9bd322f78fde3f7.zip?dl=electricalprogressiveindustry_0.7.0.zip",
-      "sha256": "008d91c74bee3b41cb8977885a3debead90b18b8e19a7ea49f568ea729d48224"
+      "version": "1.0.0-rc.1",
+      "fileid": 145333,
+      "url": "https://moddbcdn.vintagestory.at/electricalprogressiv_7c233fc6f41b3afc31a17c8d3d8ee52a.zip?dl=electricalprogressiveindustry_1.0.0-rc.1.zip",
+      "sha256": "741224c2c07d2856d77fed36a9bde2a5d04deb0b8bf2dfdf9866f60a6bc2a921"
     },
     {
       "modid": "elkaccessories",
@@ -690,10 +690,10 @@
     },
     {
       "modid": "elkadornments",
-      "version": "2.0.15",
-      "fileid": 133888,
-      "url": "https://moddbcdn.vintagestory.at/ElkAdornments2.0.15_c409f9bc799acc0c4a8090deada448dd.zip?dl=ElkAdornments2.0.15.zip",
-      "sha256": "5f8f73edf2701f43abaa78806f37f780923274f744f6376c640f9cb599c4db01"
+      "version": "2.0.16",
+      "fileid": 146651,
+      "url": "https://moddbcdn.vintagestory.at/ElkAdornments2.0.16_b6dace572ad2149635d9bc03be97b970.zip?dl=ElkAdornments2.0.16.zip",
+      "sha256": "01f89e4a4cb138ee34780202591afbb47500644d59c4b576f6ab80e538e2f1a2"
     },
     {
       "modid": "elkvariants",
@@ -704,10 +704,10 @@
     },
     {
       "modid": "emotes",
-      "version": "2.12.1",
-      "fileid": 143666,
-      "url": "https://moddbcdn.vintagestory.at/emotes_2.12.1_c21b077bf27663c100408b2792432074.zip?dl=emotes_2.12.1.zip",
-      "sha256": "ce210f990f636b553af49f4bde04af003325c6fa4a4a13a21d67a58b36e262dc"
+      "version": "2.12.4",
+      "fileid": 147309,
+      "url": "https://moddbcdn.vintagestory.at/emotes_2.12.4_650302a7dd497a6fc7347d0c2e2ff773.zip?dl=emotes_2.12.4.zip",
+      "sha256": "c00b166264d2c07c7c9c9b439424f3a3b6327d87a06f7f47ed21eb772b3e6c22"
     },
     {
       "modid": "entitynametag",
@@ -823,10 +823,10 @@
     },
     {
       "modid": "rustboundmagic",
-      "version": "4.0.8",
-      "fileid": 144126,
-      "url": "https://moddbcdn.vintagestory.at/rustboundmagic_4.0.8_6d800827f9c7311a3d8c5e458f72f359.zip?dl=rustboundmagic_4.0.8.zip",
-      "sha256": "27f9775b69d31afa181b9187d2a51fa07afc2e17b790880626417bf5b491f2a7"
+      "version": "4.0.9",
+      "fileid": 145208,
+      "url": "https://moddbcdn.vintagestory.at/rustboundmagic_4.0.9_6f66b0d10f0bf618600ce4127cc9ca14.zip?dl=rustboundmagic_4.0.9.zip",
+      "sha256": "b61ee9dff2eda4bccea3b074f53eb7c286933d85bf1ffcfb27999d02861d09ca"
     },
     {
       "modid": "shadehouse",
@@ -851,10 +851,10 @@
     },
     {
       "modid": "specializedclasses",
-      "version": "4.0.0-rc.2",
-      "fileid": 144090,
-      "url": "https://moddbcdn.vintagestory.at/specializedclasses_4_23cc3a0ad0fe4aeaa27792d846c44348.zip?dl=specializedclasses_4.0.0-rc.2.zip",
-      "sha256": "f804b711eef6f355a263ddbe71416f69ce38e6c134eb19bf4eee62a7b7755ed4"
+      "version": "4.0.0-rc.10",
+      "fileid": 147253,
+      "url": "https://moddbcdn.vintagestory.at/specializedclasses_4_9f077e290dea8b84924076a9d56cb01a.zip?dl=specializedclasses_4.0.0-rc.10.zip",
+      "sha256": "1d772c8b24405129fa3764c7cf57f16552a8d38d5a6c8328d4561e25fef28e0b"
     },
     {
       "modid": "sprinklersmod",
@@ -970,10 +970,10 @@
     },
     {
       "modid": "optitime",
-      "version": "1.5.20",
-      "fileid": 143725,
-      "url": "https://moddbcdn.vintagestory.at/OptiTime-1.5.20_615a746aa92897c6b5b5f3958f233a07.zip?dl=OptiTime-1.5.20.zip",
-      "sha256": "13dcb61146118693071c5af8ff2eaeddb6766b812e014b62ddb679d80203de70"
+      "version": "1.5.21",
+      "fileid": 144633,
+      "url": "https://moddbcdn.vintagestory.at/OptiTime-1.5.21_62b37433c24c2dfe477b2e0093066b42.zip?dl=OptiTime-1.5.21.zip",
+      "sha256": "314aed18cef71b7d84357b1286d421103c38edc818caf16f59ecce0e46884b1c"
     },
     {
       "modid": "orekiwoofsbeehives",
@@ -1012,10 +1012,10 @@
     },
     {
       "modid": "playermodellib",
-      "version": "1.25.0",
-      "fileid": 138329,
-      "url": "https://moddbcdn.vintagestory.at/playermodellib_1.25._30c0c2a0ee9117d2eb5bbcc98337bfb3.zip?dl=playermodellib_1.25.0.zip",
-      "sha256": "9a3ddf96af2dfb44e0d9ff49bf51852cb618e5b6692944a9c5b24655a8d3d106"
+      "version": "1.26.1",
+      "fileid": 144372,
+      "url": "https://moddbcdn.vintagestory.at/playermodellib_1.26._7855a53c51b04f1d7d74828f1be0a022.zip?dl=playermodellib_1.26.1.zip",
+      "sha256": "0315804e40fa2ef4546bc6ebd7ef208de15694bd5f9e144396990969124a711b"
     },
     {
       "modid": "primitivesurvival",
@@ -1040,10 +1040,10 @@
     },
     {
       "modid": "racialequality",
-      "version": "0.1.30",
-      "fileid": 135344,
-      "url": "https://moddbcdn.vintagestory.at/racialequality_0.1.3_4f3a9aa671f8f2dec9411b59cf80b9ec.zip?dl=racialequality_0.1.30.zip",
-      "sha256": "2a6698b7f6c62d08a1131babccdde66e870abd2dc2c1e995e0dad9af83226754"
+      "version": "0.1.31",
+      "fileid": 144892,
+      "url": "https://moddbcdn.vintagestory.at/racialequality_0.1.3_ee61d1a82affca853fde0697a4719043.zip?dl=racialequality_0.1.31.zip",
+      "sha256": "c25441cb75b7e9006a95d7a0b42c45db5781420609913ef27f6d2535aaedf561"
     },
     {
       "modid": "realsmoke",
@@ -1075,10 +1075,10 @@
     },
     {
       "modid": "scaffolding",
-      "version": "1.3.1",
-      "fileid": 97079,
-      "url": "https://moddbcdn.vintagestory.at/scaffolding_1.3.1_7358526f6bf3f13892583bd50a39da7f.zip?dl=scaffolding_1.3.1.zip",
-      "sha256": "8d019b14b611f40fe4b3e57babf47b4bb56a06d94a0c56ed454cb5b77685e37c"
+      "version": "1.4.0",
+      "fileid": 146942,
+      "url": "https://moddbcdn.vintagestory.at/scaffolding_1.4.0_415ca835875cc8551258149d20bb7d4c.zip?dl=scaffolding_1.4.0.zip",
+      "sha256": "3227d2f1576dffd5c0dc55b2447b2a8be3f748a9bee1bf8e5d01bd40cd900cea"
     },
     {
       "modid": "shearlib",
@@ -1194,17 +1194,17 @@
     },
     {
       "modid": "tungsten",
-      "version": "1.3.7",
-      "fileid": 111597,
-      "url": "https://moddbcdn.vintagestory.at/Tungsten-1.3.7_63d727ab81d9a10ffcbd8edbda9d7a6d.zip?dl=Tungsten-1.3.7.zip",
-      "sha256": "fd479e327555e41052da34529e8e93ab1f23bf669df105c4324c30359942ffd2"
+      "version": "1.3.8",
+      "fileid": 145676,
+      "url": "https://moddbcdn.vintagestory.at/Tungsten-1.3.8_cced267b4361f33ef7f8275a43a40ddf.zip?dl=Tungsten-1.3.8.zip",
+      "sha256": "cfdc746bda909ebe31fcc40cc9e23e51624515dbc7df8f22bf5012419a6eba1c"
     },
     {
       "modid": "universaldisplaylib",
-      "version": "1.7.0",
-      "fileid": 143186,
-      "url": "https://moddbcdn.vintagestory.at/universaldisplaylib__7e020fff0dcfc2dea161fce8ee5c3c99.zip?dl=universaldisplaylib_1.7.0.zip",
-      "sha256": "21b3a380cce397277b49b9b47c608711595af43f2ae2eef858344178321c7414"
+      "version": "1.8.0",
+      "fileid": 146838,
+      "url": "https://moddbcdn.vintagestory.at/universaldisplaylib__fdb7b5801cc74f0cef49df477e01d1fb.zip?dl=universaldisplaylib_1.8.0.zip",
+      "sha256": "697e51dca71083c7a8057a3a27dfcf4b98413466f506817e769bb9a10ecd3cc7"
     },
     {
       "modid": "valkyrjahair",
@@ -1285,10 +1285,10 @@
     },
     {
       "modid": "windowdisplay",
-      "version": "1.1.5",
-      "fileid": 143511,
-      "url": "https://moddbcdn.vintagestory.at/windowdisplay_1.1.5_12baeeb3046c9c9b92caf853c25a3d26.zip?dl=windowdisplay_1.1.5.zip",
-      "sha256": "e624a2334628fb3058dc5f99fe9f37a55e11bc2d185af36f52b6a699b5f19a5f"
+      "version": "1.1.6",
+      "fileid": 146865,
+      "url": "https://moddbcdn.vintagestory.at/windowdisplay_1.1.6_627263627f95945fc15d19cd9c215e96.zip?dl=windowdisplay_1.1.6.zip",
+      "sha256": "a65328152d726a78ed94b5705f1ba4ffc9a04755711d8d0f72dcd4e55d9934ff"
     },
     {
       "modid": "wool",
@@ -1327,10 +1327,10 @@
     },
     {
       "modid": "dovidarium",
-      "version": "1.0.5",
-      "fileid": 127179,
-      "url": "https://moddbcdn.vintagestory.at/EternalS-Dovidarium-_750870ba9f25e9e28f2053f1197c6b94.zip?dl=EternalS-Dovidarium-1.0.5.zip",
-      "sha256": "1be47de22b707c3560e596eec45efed51849aade680d0e8e268ac11f3561411e"
+      "version": "1.1.2",
+      "fileid": 148709,
+      "url": "https://moddbcdn.vintagestory.at/EternalS-Dovidarium-_4c852f78c12db32b33b6f042b7e515f9.zip?dl=EternalS-Dovidarium-1.1.2.zip",
+      "sha256": "180372bbe4d8d66443d7db204511f9255f11c0aeef86c98f8635507ea03710f3"
     },
     {
       "modid": "duskridgesettlerscore",
@@ -1348,17 +1348,17 @@
     },
     {
       "modid": "facore",
-      "version": "1.6.0",
-      "fileid": 141460,
-      "url": "https://moddbcdn.vintagestory.at/FACore+1.6.0_a0b08c1413999dc49895e550d3167bb0.zip?dl=FACore%201.6.0.zip",
-      "sha256": "028acef3d98c4e89a9a383d71e883a33f5cabaf3c29d8b0e05026d891017849e"
+      "version": "1.7.0",
+      "fileid": 145800,
+      "url": "https://moddbcdn.vintagestory.at/FACore+1.7.0_d9cdf7530e6d3fb604660bd796f6f5e9.zip?dl=FACore%201.7.0.zip",
+      "sha256": "b82840f85bdb230e96ae793870348a8b5ae657e548bbee9cd42e00d9b24b55e1"
     },
     {
       "modid": "fadynasties",
-      "version": "2.4.0",
-      "fileid": 137828,
-      "url": "https://moddbcdn.vintagestory.at/FA-Chinese-Dynasties_e804d12da04208072106e6da1aaa8bf5.zip?dl=FA-Chinese-Dynasties%202.4.0.zip",
-      "sha256": "e0d23ac2f849da6afc17099c5af5ed6df4c31560ef618625c7d1fbcb76b6150e"
+      "version": "2.4.1",
+      "fileid": 146331,
+      "url": "https://moddbcdn.vintagestory.at/FA-Chinese-Dynasties_3a8062b7a1af737e857e9597ebe80b95.zip?dl=FA-Chinese-Dynasties%202.4.1.zip",
+      "sha256": "608c1b54a2db6e07aff8a29f7a3b20931a8ee462fc17b08fe7ed875a9c824332"
     },
     {
       "modid": "fagothic",
@@ -1383,10 +1383,10 @@
     },
     {
       "modid": "favarangian",
-      "version": "2.2.1",
-      "fileid": 138064,
-      "url": "https://moddbcdn.vintagestory.at/FA-Varangian+2.2.1_99ab1bf53938a1aa53c70dc9315bcf16.zip?dl=FA-Varangian%202.2.1.zip",
-      "sha256": "4f0566bd876a12013643eedff6e02a93db69634cd5ec8fa6120866e08266a616"
+      "version": "2.3.0",
+      "fileid": 145801,
+      "url": "https://moddbcdn.vintagestory.at/FA-Varangian+2.3.0_8d9b643aa093603cbb3c2fa6d2dffdc3.zip?dl=FA-Varangian%202.3.0.zip",
+      "sha256": "1579dac0865156336c14b3fe21864c656d4581bf2fab3473465a97f927abc563"
     },
     {
       "modid": "faviking",
@@ -1411,10 +1411,10 @@
     },
     {
       "modid": "gondolacablecar",
-      "version": "1.0.0",
-      "fileid": 142995,
-      "url": "https://moddbcdn.vintagestory.at/GondolaCableCar_1.0._e0af7d3df3614e662aab1cf37911eeed.zip?dl=GondolaCableCar_1.0.0.zip",
-      "sha256": "d594b12b02dc29cf3d5c40b8d8447f45b50b238b9e2fcbc74fccd7a064c391a4"
+      "version": "1.1.4",
+      "fileid": 146908,
+      "url": "https://moddbcdn.vintagestory.at/GondolaCableCar_1.1._ba8280a37b62d0435cac431fa89fb388.zip?dl=GondolaCableCar_1.1.4.zip",
+      "sha256": "ce85b0509e125ee5b9154a889aa68bcc7381e951637f1b73bb04b0209a37c9bf"
     },
     {
       "modid": "japanesearchitecture",
@@ -1425,10 +1425,10 @@
     },
     {
       "modid": "loggingmod",
-      "version": "0.3.6",
-      "fileid": 105204,
-      "url": "https://moddbcdn.vintagestory.at/LoggingMod0.3.6_be2137ddcfdf8912e731860023f520f9.zip?dl=LoggingMod0.3.6.zip",
-      "sha256": "c0caa746dc5c745fd1c32076d2b62bfce20642f5f4b4a718b36d6e6ebfe7468b"
+      "version": "0.3.7",
+      "fileid": 144865,
+      "url": "https://moddbcdn.vintagestory.at/LoggingExpanded0.3.7_8e4691eae548c14ad95da1e6d90536a8.zip?dl=LoggingExpanded0.3.7.zip",
+      "sha256": "1711c5d545e660a8d6a1a3ce39478722b21ba807fe3437643c00560e4bb0805a"
     },
     {
       "modid": "pantherinae",

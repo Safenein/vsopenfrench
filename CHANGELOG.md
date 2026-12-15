@@ -96,6 +96,30 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
   le signale dans le rapport. Le workflow `mods.yml` échouait chaque lundi depuis le 9 novembre.
 - Mod Traductions FR (modtraductionsfr), retiré de la ModDB, sort du modpack de référence
   (210 mods) et de `TRANSLATION_PACKS`. Skeletons, lui aussi absent de la ModDB, reste en 0.6.2.
+- Modpack de référence mis à jour une quatrième fois (30 mods, dont Expanded Foods 2.0.0-dev.19,
+  EF Meals Module 1.0.0-dev.10, Specialized Classes 4.0.0-rc.10, Gondola Cable Car 1.1.4,
+  Electrical Progressive: Industry 1.0.0-rc.1, Dovidarium 1.1.2) et ses 4 272 nouveaux textes
+  traduits :
+  - EF Meals Module : ingrédients de tous les plats (pâtes chaudes et froides, salades, gratins,
+    pilafs, compotes, yaourts, 2 605 textes) et gabarits des noms de plats refaits, l'anglais
+    ayant changé leurs paramètres ;
+  - Expanded Foods (`vs-gen`) : fritures, boulettes, champignons panés, fruits confits et
+    gélatines comme ingrédients de recette (« carotte frite (à moitié cuite) », « boulettes
+    d'amarante de luxe »), tarte mystère ; 55 boissons ont perdu « Portion de » (« Vin de goyave
+    fort ») ; cidres de callicarpe et de figue de Barbarie devenus des vins ;
+  - Specialized Classes : savoir-faire des classes (« Fabriqué par un fléchier »), statistiques,
+    caractéristiques Trempe, Couture, Ajusté, Pierre à aiguiser, Buisson à viande ;
+  - Gondola Cable Car : ligne primitive (embarcadère, nacelle-tonneau), aménagement des cabines ;
+  - Electrical Progressive: Industry : distillateur industriel, recycleur, solénoïde, cloche ;
+  - Dovidarium : recettes épinglées et catalogue de recettes ; Logging Expanded : chevalets de
+    tronçonnage, claies à troncs, pages du guide réalignées sur l'anglais ; Jaunt (actions de
+    monture), éclaireur varègue, râtelier à herbes d'A Culinary Artillery.
+- `vs-gen` : familles d'ingrédients de recette dans `gen/expandedfoods.json` (« familles »,
+  « gabarits », « tables ») : une regex sur la clé donne l'ingrédient, un gabarit accordé en genre
+  et en nombre donne le texte, ou bien l'ingrédient reprend le nom affiché de l'objet (« soeur »).
+- Clés disparues de l'anglais ou désormais traduites par leur mod retirées (centrifugeuse
+  d'Electrical Progressive, échafaudages, taux de faim de Specialized Classes, tartes à la
+  bouillie SoulStorm).
 
 ## [0.4.0] - 2026-10-04
 

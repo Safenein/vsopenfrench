@@ -232,7 +232,6 @@
   "game:trait-skeletons-co-possessedbones": "<font color=\"#eeee84\">• Os possédés</font> ",
   "game:trait-skeletons-co-infectedbones": "<font color=\"#eeee84\">• Os infectés</font> ",
   "game:charattribute-maxhealthExtraPoints--8": "-8 points de vie",
-  "game:charattribute-hungerrate--0.9": "-90 % de détérioration de la faim",
   "game:charattribute-miningSpeedMul-0.2": "+20 % vitesse de minage/récolte",
   "game:charattribute-walkspeed--0.2": "-20 % de vitesse de marche",
   "game:charattribute-sprintSpeed--0.1": "-10 % de vitesse de course",

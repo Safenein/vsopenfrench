@@ -394,7 +394,11 @@ let
       sinon dans le premier gabarit de son type dont la regex « en » correspond au texte anglais,
       avec le nom français du code tiré de la table du gabarit (« fruits » par défaut).
     - gen/expandedfoods.json -> assets/expandedfoods : tartes mixtes décomposées par motifs (« A/B pie »)
-      et glossaire des ingrédients, noms spéciaux, légumes émincés, « cles ».
+      et glossaire des ingrédients, noms spéciaux, légumes émincés, « cles ». Les ingrédients de recette
+      combinatoires (fritures, fruits confits, gélatines) passent par « familles » : la regex « cle »
+      (préfixe de domaine et -insturmentalcase ôtés) donne le code, puis soit « soeur », le nom affiché
+      de l'objet lui-même, soit le premier des « gabarits » nommés dont la regex « en » correspond au
+      texte anglais, accordé avec l'entrée du code dans la table (genre, nombre, article, élision).
     - gen/pipeleaf.json -> assets/pipeleaf : mélanges de deux plantes, formes à fumer, pipes par
       métal, descriptions par paire de plantes, et « cles » (clés qualifiées).
     - gen/heraldique.json -> heraldry, capes, heraldrybanners, morebanners : motif × émail
@@ -603,13 +607,15 @@ let
         else:
             put("pipeleaf", qkey, value)
 
-    # --- expandedfoods : tartes mixtes (« A/B pie »), légumes émincés, ingrédients liquides ---
+    # --- expandedfoods : tartes mixtes (« A/B pie »), légumes émincés, familles d'ingrédients, liquides ---
 
     expanded = json.loads((ROOT / "gen/expandedfoods.json").read_text("utf-8"))
     PIE_EF = re.compile(r"^game:pie-(?:single|mixed)-.+-(raw|partbaked|perfect|charred)$")
     CHOPPED = re.compile(r"^(?:game:)?recipeingredient-item-cookedchoppedvegetable-(.+)-\*(?:-insturmentalcase)?$")
     LIQUID = re.compile(r"^(?:game:)?recipeingredient-item-(.+?)(?:-topping|-insturmentalcase|-)?$")
     STATE_EN = re.compile(r"\s*\((?:raw|part-baked|charred)\)$")
+    FAMILIES = [(re.compile(family["cle"]), family) for family in expanded["familles"]]
+    FAMILY_KEY = re.compile(r"^(?:game:|expandedfoods:)?(.+?)(?:-insturmentalcase)?$")
 
     def in_container(code):
         """Nom français affiché pour le contenu d'un récipient (« Cidre de pomme »), livré ici ou ailleurs."""
@@ -633,6 +639,36 @@ let
             return rule["fr"].format(tarte=expanded["tartes"][kind], **{n: p["fr"] for n, p in parts.items()})
         return None
 
+    def sibling(qkey):
+        """Nom français affiché d'un objet du mod, livré ici (déjà ou plus loin) ou ailleurs."""
+        if qkey in placed or qkey in shown:
+            return placed.get(qkey) or shown[qkey]
+        if qkey in english["expandedfoods"]:
+            return translate_expanded(qkey, english["expandedfoods"][qkey][2])[0]
+        return None
+
+    def family_name(key, text):
+        """Ingrédient de recette d'une famille combinatoire : (texte, erreur), ou None hors famille."""
+        stem = FAMILY_KEY.match(key).group(1)
+        for pattern, family in FAMILIES:
+            m = pattern.match(stem)
+            if not m:
+                continue
+            code = m.groupdict().get("code", family.get("code"))
+            if "soeur" in family:
+                name = sibling(family["soeur"].format(code=code))
+                if name is None:
+                    return None, f"objet « {family['soeur'].format(code=code)} » sans nom français"
+                return same_case(name, text), None
+            entry = expanded["tables"][family["table"]].get(code)
+            if entry is None:
+                return None, f"code « {code} » absent de la table « {family['table']} »"
+            for rule in expanded["gabarits"][family["gabarits"]]:
+                if re.search(rule["en"], text, re.I):
+                    return same_case(rule["fr"].format(**fruit_fields(entry)), text), None
+            return None, f"texte anglais hors gabarit ({family['gabarits']})"
+        return None
+
     def translate_expanded(qkey, text):
         key = qkey.split(":", 1)[1] if qkey.startswith("expandedfoods:") else qkey
         if key in expanded["cles"]:
@@ -648,6 +684,8 @@ let
             if name is None:
                 return None, "nom de tarte hors motifs et hors « noms »"
             return name + expanded["etats"][m.group(1)], None
+        if found := family_name(key, text):
+            return found
         # Ingrédient d'un plat (boisson, bouillon, sauce) : le nom de la boisson telle qu'on la voit
         # dans son récipient, plutôt que l'anglais propre à la recette (« sake » pour le whisky de riz).
         if (m := LIQUID.match(key)) and (name := in_container(m.group(1))):

@@ -100,6 +100,7 @@
   "blockhelp-latch": "Mettre le loquet",
   "blockhelp-unlatch": "Retirer le loquet",
   "info-latched": "Loquet mis par {0}",
+  "info-perish-shutaway": "Stocké à l'intérieur : {0}x",
   "latched-locked": "Le loquet de cette fenêtre est mis",
   "latched-notyours": "Seul {0} peut retirer le loquet de cette fenêtre",
   "latch-shutfirst": "Fermez la fenêtre avant d'y mettre le loquet",

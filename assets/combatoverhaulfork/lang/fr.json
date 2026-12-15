@@ -39,6 +39,8 @@
   "combatoverhaul:setting-comment-vanilla_armor_grid_recipes": "Autorise les recettes en grille d'armure et de réparation d'armure vanilla que Combat Overhaul remplace. Nécessite un rechargement du monde.",
   "combatoverhaul:setting-toolsmith_integration_enabled": "Intégration Toolsmith",
   "combatoverhaul:setting-comment-toolsmith_integration_enabled": "Active les hooks de compatibilité de Combat Overhaul avec Toolsmith. Nécessite un redémarrage ou un rechargement du monde.",
+  "combatoverhaul:setting-toolsmith_multipart_rendering_enabled": "Rendu des pièces d'arme Toolsmith",
+  "combatoverhaul:setting-comment-toolsmith_multipart_rendering_enabled": "Affiche les manches et les ligatures de Toolsmith sur les armes de Combat Overhaul. Les armes nouvellement fabriquées conservent leurs pièces tant que l'option est désactivée : le réglage peut donc être modifié sans recharger le monde.",
   "combatoverhaul:setting-title-ranged-settings": "Distance",
   "combatoverhaul:setting-title-debug-particles-settings": "Paramètres de particules de débogage (rechargement du monde non requis)",
   "combatoverhaul:setting-flip_direction_after_attack": "Inverser la direction d'attaque après une attaque",

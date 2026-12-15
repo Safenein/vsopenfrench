@@ -21,5 +21,19 @@
   "game:jaunt-percent-protection": "Protection : {0} %",
   "game:jaunt-walkspeed": "Vitesse de marche : {0} %",
   "jaunt:armorerror": "Impossible d'équiper une armure tant qu'une couverture est en place !",
-  "jaunt:blanketerror": "Impossible d'équiper une couverture tant qu'une armure est en place !"
+  "jaunt:blanketerror": "Impossible d'équiper une couverture tant qu'une armure est en place !",
+  "jaunt:infotext-wandertimer": "Pourra vagabonder dans {0} heures",
+  "jaunt:infotext-foodseektimer": "Pourra chercher de la nourriture dans {0} heures",
+  "jaunt:ingameerror-action-notconfigured": "{0} n'est pas disponible pour cette monture.",
+  "jaunt:ingameerror-action-level": "niveau trop bas pour {0}",
+  "jaunt:ingameerror-action-cooldown": "{0} est encore en récupération.",
+  "jaunt:ingameerror-action-wronggait": "Aucune action n'est configurée pour la touche {0} à l'allure actuelle",
+  "jaunt:ingameerror-action-nostamina": "Pas assez d'endurance pour {0}",
+  "jaunt:hotkey-mounted-action1": "Jaunt : action de monture 1",
+  "jaunt:hotkey-mounted-action2": "Jaunt : action de monture 2",
+  "jaunt:hotkey-mounted-action3": "Jaunt : action de monture 3",
+  "jaunt:hotkey-mounted-action4": "Jaunt : action de monture 4",
+  "jaunt:hotkey-raycasting-collisionavoidance": "Jaunt : activer/désactiver l'évitement des collisions à dos de monture",
+  "jaunt:hotkey-raycasting-pathfollow": "Jaunt : activer/désactiver le suivi des chemins à dos de monture",
+  "ingamediscovery-jaunt:ridingxp-levelup": "{0} atteint le niveau {1}"
 }

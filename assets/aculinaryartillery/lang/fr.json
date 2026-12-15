@@ -464,5 +464,14 @@
   "block-sealingwaxbrick-wax-red-hard": "Brique de cire durcie (rouge)",
   "block-sealingwaxbrick-wax-white-hard": "Brique de cire durcie (blanche)",
   "block-sealingwaxbrick-wax-yellow-hard": "Brique de cire durcie (jaune)",
-  "blockdesc-sealingwaxbrick-*-*-hard": "Des briques destinées à préserver ce qui pourrit et se corrompt."
+  "blockdesc-sealingwaxbrick-*-*-hard": "Des briques destinées à préserver ce qui pourrit et se corrompt.",
+  "blockhelp-herbrack-add-one": "En ajouter un",
+  "blockhelp-herbrack-add-bulk": "En ajouter plusieurs",
+  "blockhelp-herbrack-remove-one": "En retirer un",
+  "blockhelp-herbrack-remove-bulk": "En retirer plusieurs",
+  "liquid-container-nooffhandknife": "Vous devez tenir un couteau dans la main gauche pour desceller un récipient",
+  "collectibleobject-perish-rate-desc": "<font color=\"lightgreen\">Vitesse de dégradation une fois appliqué à un récipient : {p0:0.#x||#.#x}</font>",
+  "collectibleobject-container-cure-rate-desc": "<font color=\"lightgreen\">Vitesse de maturation une fois appliqué à un récipient : {p0:0.#x||#.#x}</font>",
+  "efrecipes:expanded-food-has-mealsatlossdelay": "<font color=\"lightgreen\">Copieux et nourrissant. Suspend la perte de satiété comme un repas cuisiné.</font>",
+  "block-handbooktext-sealingwaxbrick": "Une fois que vous avez un récipient à liquide plein de cire durcie, appuyez sur <hk>Ctrl</hk> + <icon name='rightmousebutton'></icon> en visant le sol pour en vider le contenu, que vous pourrez ensuite ramasser."
 }

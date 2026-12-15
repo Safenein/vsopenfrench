@@ -61,7 +61,8 @@ modifier à la main :
 
 - `assets/wcfefcompat/lang/fr.json` depuis `gen/wcfefcompat.json` (gabarits par type de produit,
   glossaire des fruits avec leur genre, clés traduites à la main) ;
-- `assets/expandedfoods/lang/fr.json` depuis `gen/expandedfoods.json` (ingrédients des tartes mixtes,
+- `assets/expandedfoods/lang/fr.json` depuis `gen/expandedfoods.json` (familles d'ingrédients de
+  recette par gabarits accordés : fritures, fruits confits, gélatines ; ingrédients des tartes mixtes,
   motifs anglais « A/B pie », noms spéciaux, légumes émincés) ;
 - `assets/pipeleaf/lang/fr.json` depuis `gen/pipeleaf.json` (plantes, métaux, descriptions des
   mélanges par paire de plantes, clés traduites à la main) ;

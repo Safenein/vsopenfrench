@@ -279,7 +279,8 @@
     "Soy fruit pie": "Tarte au soja et aux fruits",
     "Soy pot pie": "Tarte aux restes et au soja",
     "Vegan pie": "Tarte végane",
-    "Vegetarian quiche": "Quiche végétarienne"
+    "Vegetarian quiche": "Quiche végétarienne",
+    "Mystery pie": "Tarte mystère"
   },
   "cles": {
     "spile-product-birchsapportion": "sève de bouleau",
@@ -299,7 +300,11 @@
     "item-breadedvegetable-rye-fennel-cooked": "Fenouil frit au seigle",
     "item-breadedvegetable-rye-pickledfennel-cooked": "Fenouil mariné frit au seigle",
     "game:meal-ingredient-stew-primary-roastedgrain-sunflower": "tournesol grillé",
-    "game:meal-ingredient-stew-secondary-roastedgrain-sunflower": "tournesol grillé"
+    "game:meal-ingredient-stew-secondary-roastedgrain-sunflower": "tournesol grillé",
+    "game:handbook-mealingredient-mushroom": "champignons",
+    "game:handbook-mealingredient-soy": "soja",
+    "game:handbook-mealingredient-pastaextra": "pâtes",
+    "game:handbook-mealingredient-salad": "mélange de salade"
   },
   "emince": {
     "carrot": "carottes émincées",
@@ -318,6 +323,333 @@
     "papyrusroot": "racines de papyrus émincées",
     "bellpepper": "poivron émincé",
     "pickledbellpepper": "poivron mariné émincé"
+  },
+  "familles": [
+    {
+      "cle": "^recipeingredient-item-breadedvegetable-[a-z]+-(?P<code>[a-z]+)-[a-z]+$",
+      "table": "panes",
+      "gabarits": "frits"
+    },
+    {
+      "cle": "^recipeingredient-item-breadedmeatnugget-[a-z]+-(?P<code>[a-z]+)-[a-z]+$",
+      "table": "panes",
+      "gabarits": "frits"
+    },
+    {
+      "cle": "^recipeingredient-item-breadedfishnugget-[a-z]+-[a-z]+$",
+      "code": "fishfillet",
+      "table": "panes",
+      "gabarits": "frits"
+    },
+    {
+      "cle": "^recipeingredient-item-breadedmushroom-(?P<code>[a-z]+)-[a-z]+$",
+      "table": "farines",
+      "gabarits": "champignons"
+    },
+    {
+      "cle": "^recipeingredient-item-breadedball-(?P<code>[a-z]+)-[a-z]+$",
+      "table": "farines",
+      "gabarits": "boulettes"
+    },
+    {
+      "cle": "^recipeingredient-item-candiedfruit-(?P<code>[a-z]+)$",
+      "table": "confits",
+      "gabarits": "confits"
+    },
+    {
+      "cle": "^recipeingredient-item-gelatin-(?P<code>[a-z]+)$",
+      "soeur": "expandedfoods:item-gelatin-{code}"
+    }
+  ],
+  "gabarits": {
+    "frits": [
+      {
+        "en": "^fried .+ \\(part-baked\\)$",
+        "fr": "{nom} frit{e}{s} (à moitié cuit{e}{s})"
+      },
+      {
+        "en": "^fried .+ \\(charred\\)$",
+        "fr": "{nom} frit{e}{s} (carbonisé{e}{s})"
+      },
+      {
+        "en": "^fried ",
+        "fr": "{nom} frit{e}{s}"
+      },
+      {
+        "en": "^deluxe .+ \\(part-baked\\)$",
+        "fr": "{nom} de luxe (à moitié cuit{e}{s})"
+      },
+      {
+        "en": "^deluxe .+ \\(charred\\)$",
+        "fr": "{nom} de luxe (carbonisé{e}{s})"
+      },
+      {
+        "en": "^deluxe ",
+        "fr": "{nom} de luxe"
+      }
+    ],
+    "champignons": [
+      {
+        "en": "^fried ",
+        "fr": "champignon frit {a}"
+      },
+      {
+        "en": "^deluxe ",
+        "fr": "champignon {a} de luxe"
+      }
+    ],
+    "boulettes": [
+      {
+        "en": "^fried ",
+        "fr": "boulettes {de} frites"
+      },
+      {
+        "en": "^deluxe ",
+        "fr": "boulettes {de} de luxe"
+      }
+    ],
+    "confits": [
+      {
+        "en": "^candied ",
+        "fr": "{nom} confit{e}{s}"
+      }
+    ]
+  },
+  "tables": {
+    "panes": {
+      "carrot": {
+        "fr": "carotte",
+        "genre": "f"
+      },
+      "onion": {
+        "fr": "oignon",
+        "genre": "m"
+      },
+      "turnip": {
+        "fr": "navet",
+        "genre": "m"
+      },
+      "parsnip": {
+        "fr": "panais",
+        "genre": "m"
+      },
+      "pumpkin": {
+        "fr": "citrouille",
+        "genre": "f"
+      },
+      "cassava": {
+        "fr": "manioc",
+        "genre": "m"
+      },
+      "pickledcarrot": {
+        "fr": "carotte marinée",
+        "genre": "f"
+      },
+      "pickledonion": {
+        "fr": "oignon mariné",
+        "genre": "m"
+      },
+      "pickledturnip": {
+        "fr": "navet mariné",
+        "genre": "m"
+      },
+      "pickledparsnip": {
+        "fr": "panais mariné",
+        "genre": "m"
+      },
+      "pickledpumpkin": {
+        "fr": "citrouille marinée",
+        "genre": "f"
+      },
+      "kingbolete": {
+        "fr": "cèpe de Bordeaux",
+        "genre": "m"
+      },
+      "fieldmushroom": {
+        "fr": "rosé-des-prés",
+        "genre": "m"
+      },
+      "flyagaric": {
+        "fr": "amanite tue-mouches",
+        "genre": "f"
+      },
+      "bushmeat": {
+        "fr": "viande coriace",
+        "genre": "f"
+      },
+      "poultry": {
+        "fr": "volaille",
+        "genre": "f"
+      },
+      "redmeat": {
+        "fr": "viande rouge",
+        "genre": "f"
+      },
+      "fishfillet": {
+        "fr": "filet de poisson",
+        "genre": "m"
+      }
+    },
+    "farines": {
+      "flax": {
+        "fr": "lin",
+        "genre": "m"
+      },
+      "rice": {
+        "fr": "riz",
+        "genre": "m"
+      },
+      "rye": {
+        "fr": "seigle",
+        "genre": "m"
+      },
+      "spelt": {
+        "fr": "épeautre",
+        "genre": "m"
+      },
+      "cassava": {
+        "fr": "manioc",
+        "genre": "m"
+      },
+      "amaranth": {
+        "fr": "amarante",
+        "genre": "f"
+      },
+      "sunflower": {
+        "fr": "tournesol",
+        "genre": "m"
+      },
+      "birch": {
+        "fr": "bouleau",
+        "genre": "m"
+      },
+      "pine": {
+        "fr": "pin",
+        "genre": "m"
+      },
+      "maple": {
+        "fr": "érable",
+        "genre": "m"
+      }
+    },
+    "confits": {
+      "apple": {
+        "fr": "pomme",
+        "genre": "f"
+      },
+      "beautyberry": {
+        "fr": "baies de callicarpe",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "blackberry": {
+        "fr": "mûres",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "blackcurrant": {
+        "fr": "cassis",
+        "genre": "m",
+        "nombre": "pluriel"
+      },
+      "blueberry": {
+        "fr": "myrtilles",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "breadfruit": {
+        "fr": "fruit à pain",
+        "genre": "m"
+      },
+      "cactusfruit": {
+        "fr": "figue de Barbarie",
+        "genre": "f"
+      },
+      "cherry": {
+        "fr": "cerises",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "cloudberry": {
+        "fr": "plaquebières",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "cranberry": {
+        "fr": "canneberges",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "gooseberry": {
+        "fr": "groseilles à maquereau",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "guava": {
+        "fr": "goyave",
+        "genre": "f"
+      },
+      "kumquat": {
+        "fr": "kumquat",
+        "genre": "m"
+      },
+      "lychee": {
+        "fr": "litchi",
+        "genre": "m"
+      },
+      "mango": {
+        "fr": "mangue",
+        "genre": "f"
+      },
+      "orange": {
+        "fr": "orange",
+        "genre": "f"
+      },
+      "peach": {
+        "fr": "pêche",
+        "genre": "f"
+      },
+      "pear": {
+        "fr": "poire",
+        "genre": "f"
+      },
+      "pineapple": {
+        "fr": "ananas",
+        "genre": "m"
+      },
+      "plumnatal": {
+        "fr": "prune du Natal",
+        "genre": "f"
+      },
+      "pomegranate": {
+        "fr": "grenade",
+        "genre": "f"
+      },
+      "raspberry": {
+        "fr": "framboises",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "redcurrant": {
+        "fr": "groseilles rouges",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "saguaro": {
+        "fr": "saguaro",
+        "genre": "m"
+      },
+      "strawberry": {
+        "fr": "fraises",
+        "genre": "f",
+        "nombre": "pluriel"
+      },
+      "whitecurrant": {
+        "fr": "groseilles blanches",
+        "genre": "f",
+        "nombre": "pluriel"
+      }
+    }
   },
   "textes": {
     "Dried beautyberry": "Baie de callicarpe séchée",
@@ -1078,6 +1410,22 @@
     "Roasted rye candy": "Nougatine de seigle grillé",
     "Roasted spelt candy": "Nougatine d'épeautre grillé",
     "redcurrant mash": "marc de groseille rouge",
-    "whitecurrant mash": "marc de groseille blanche"
+    "whitecurrant mash": "marc de groseille blanche",
+    "Strong cloudberry wine": "Vin de plaquebière fort",
+    "Strong kumquat cider": "Cidre de kumquat fort",
+    "Fine cloudberry wine": "Vin de plaquebière raffiné",
+    "Fine kumquat cider": "Cidre de kumquat raffiné",
+    "Vintage beautyberry brandy": "Eau-de-vie de baie de callicarpe millésimée",
+    "Vintage blackberry brandy": "Eau-de-vie de mûre millésimée",
+    "Vintage cactusfruit brandy": "Eau-de-vie de figue de Barbarie millésimée",
+    "Vintage cloudberry brandy": "Eau-de-vie de plaquebière millésimée",
+    "Vintage gooseberry brandy": "Eau-de-vie de groseille à maquereau millésimée",
+    "Vintage guava brandy": "Eau-de-vie de goyave millésimée",
+    "Vintage kumquat brandy": "Eau-de-vie de kumquat millésimée",
+    "Vintage big num-num brandy": "Eau-de-vie de prune du Natal millésimée",
+    "Vintage raspberry brandy": "Eau-de-vie de framboise millésimée",
+    "Vintage strawberry brandy": "Eau-de-vie de fraise millésimée",
+    "beautyberry wine": "vin de baie de callicarpe",
+    "cactus fruit wine": "vin de figue de Barbarie"
   }
 }

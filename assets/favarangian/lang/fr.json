@@ -32,5 +32,14 @@
   "item-platebody-veteran-steel": "Armure de vétéran varègue (Acier)",
   "item-platelegs-captain-iron": "Jambières de capitaine varègue (Fer)",
   "item-platelegs-captain-meteoriciron": "Jambières de capitaine varègue (Fer météorique)",
-  "item-platelegs-captain-steel": "Jambières de capitaine varègue (Acier)"
+  "item-platelegs-captain-steel": "Jambières de capitaine varègue (Acier)",
+  "favarangian:item-brigandinehead-scout-iron": "Casque d'éclaireur varègue (Fer)",
+  "favarangian:item-brigandinehead-scout-meteoriciron": "Casque d'éclaireur varègue (Fer météorique)",
+  "favarangian:item-brigandinehead-scout-steel": "Casque d'éclaireur varègue (Acier)",
+  "favarangian:item-brigandinebody-scout-iron": "Armure d'éclaireur varègue (Fer)",
+  "favarangian:item-brigandinebody-scout-meteoriciron": "Armure d'éclaireur varègue (Fer météorique)",
+  "favarangian:item-brigandinebody-scout-steel": "Armure d'éclaireur varègue (Acier)",
+  "favarangian:item-brigandinelegs-scout-iron": "Jambières d'éclaireur varègue (Fer)",
+  "favarangian:item-brigandinelegs-scout-meteoriciron": "Jambières d'éclaireur varègue (Fer météorique)",
+  "favarangian:item-brigandinelegs-scout-steel": "Jambières d'éclaireur varègue (Acier)"
 }
