@@ -5,6 +5,8 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
 ## [Non publié]
 
+## [0.5.0] - 2026-12-20
+
 - vsopenfrench devient un pack *theme* : chargé après tous les mods, ses traductions s'affichent
   même quand un mod à dépendances livre un fr.json resté en anglais (armoryfork, pandaxskills,
   quiversfork, tabletopgames, electricalprogressiveindustry). `vs-test` vérifie qu'il charge en

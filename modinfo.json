@@ -2,7 +2,7 @@
   "type": "theme",
   "modid": "vsopenfrench",
   "name": "Traductions françaises complémentaires",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "side": "Universal",
   "requiredOnClient": false,
   "requiredOnServer": false,
